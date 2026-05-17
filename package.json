@@ -1,0 +1,21 @@
+{
+  "name": "wildrydes",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "vite": "^8.0.13"
+  },
+  "dependencies": {
+    "amazon-cognito-identity-js": "^6.3.16",
+    "jquery": "^4.0.0"
+  }
+}

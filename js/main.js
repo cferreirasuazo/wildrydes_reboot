@@ -1,1 +1,9 @@
-"use strict";!function(){var n=$("html"),t=function(){$(".btn-menu").on("click",function(t){t.preventDefault(),n.toggleClass("menu-opened")})},e=function(){t()};e()}();
+import $ from "jquery";
+
+(function () {
+  var $html = $("html");
+  $(".btn-menu").on("click", function (e) {
+    e.preventDefault();
+    $html.toggleClass("menu-opened");
+  });
+})();

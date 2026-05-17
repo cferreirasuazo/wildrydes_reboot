@@ -1,4 +1,4 @@
-/*global WildRydes _config*/
+import $ from "jquery";
 
 var WildRydes = window.WildRydes || {};
 WildRydes.map = WildRydes.map || {};
@@ -119,4 +119,4 @@ WildRydes.map = WildRydes.map || {};
             view.graphics.remove(pinGraphic);
         };
     });
-}(jQuery));
+}($));
