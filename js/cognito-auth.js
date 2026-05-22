@@ -117,7 +117,7 @@ var WildRydes = window.WildRydes || {};
   }
 
   function toUsername(email) {
-    return email.replace("@", "-at-");
+    return email;
   }
 
   /*
@@ -125,9 +125,9 @@ var WildRydes = window.WildRydes || {};
    */
 
   $(function onDocReady() {
-    $("#signinForm").submit(handleSignin);
-    $("#registrationForm").submit(handleRegister);
-    $("#verifyForm").submit(handleVerify);
+    $("#signinForm").on("submit", handleSignin);
+    $("#registrationForm").on("submit", handleRegister);
+    $("#verifyForm").on("submit", handleVerify);
   });
 
   function handleSignin(event) {
