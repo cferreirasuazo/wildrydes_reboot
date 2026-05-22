@@ -27,6 +27,15 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
+      - name: Create .env file
+        run: |
+          cat <<EOF > .env
+          VITE_COGNITO_USER_POOL_ID=${{ secrets.VITE_COGNITO_USER_POOL_ID }}
+          VITE_COGNITO_CLIENT_ID=${{ secrets.VITE_COGNITO_CLIENT_ID }}
+          VITE_COGNITO_REGION=${{ secrets.VITE_COGNITO_REGION }}
+          VITE_API_URL=${{ secrets.VITE_API_URL }}
+          EOF
+
       - name: Build
         run: npm run build
 
