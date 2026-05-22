@@ -1,5 +1,6 @@
 import $ from "jquery";
 import "./cognito-auth.js";
+import "./esri-map.js";
 
 var WildRydes = window.WildRydes || {};
 WildRydes.map = WildRydes.map || {};

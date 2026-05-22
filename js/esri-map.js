@@ -1,7 +1,9 @@
+import unicornIconUrl from '../images/unicorn-icon.png';
+
 var WildRydes = window.WildRydes || {};
 WildRydes.map = WildRydes.map || {};
 
-(function leafletMapScopeWrapper($) {
+(function leafletMapScopeWrapper() {
     var wrMap = WildRydes.map;
 
     var map = L.map('map').setView([47.60, -122.31], 12);
@@ -14,7 +16,7 @@ WildRydes.map = WildRydes.map || {};
     var unicornMarker = null;
 
     var unicornIcon = L.icon({
-        iconUrl: '/images/unicorn-icon.png',
+        iconUrl: unicornIconUrl,
         iconSize: [25, 25]
     });
 
@@ -89,4 +91,4 @@ WildRydes.map = WildRydes.map || {};
             pinMarker = null;
         }
     };
-}($));
+}());
