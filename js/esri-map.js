@@ -57,7 +57,7 @@ WildRydes.map = WildRydes.map || {};
         }
         pinMarker = L.marker([latlng.lat, latlng.lng]).addTo(map);
 
-        $(wrMap).trigger('pickupChange');
+        document.dispatchEvent(new CustomEvent('pickupChange'));
     });
 
     wrMap.animate = function animate(origin, dest, callback) {

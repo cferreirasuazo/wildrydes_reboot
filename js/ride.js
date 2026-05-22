@@ -32,6 +32,7 @@ WildRydes.map = WildRydes.map || {};
         },
       }),
       contentType: "application/json",
+      dataType: "json",
       success: completeRequest,
       error: function ajaxError(jqXHR, textStatus, errorThrown) {
         console.error(
@@ -74,7 +75,7 @@ WildRydes.map = WildRydes.map || {};
   // Register click handler for #request button
   $(function onDocReady() {
     $("#request").click(handleRequestClick);
-    $(WildRydes.map).on("pickupChange", handlePickupChanged);
+    document.addEventListener("pickupChange", handlePickupChanged);
 
     WildRydes.authToken.then(function updateAuthMessage(token) {
       if (token) {

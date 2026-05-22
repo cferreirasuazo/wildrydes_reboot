@@ -9,9 +9,10 @@ html, body, #main, #map {
     position: absolute;
     right: 10px;
     top: 10px;
-    z-index: 100;
+    z-index: 1001;
     width: 275px;
     background: transparent;
+    will-change: transform;
 }
 
 .info .panel-body {
